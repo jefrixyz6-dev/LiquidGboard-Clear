@@ -1,11 +1,10 @@
-## CMDLite 2613 AX — Crystal Liquid Glass (`2613-Lite-AX-LG`)
+## KLEE-Tweaks 2613 AX — Crystal Liquid Glass (`2613-AX`)
 
-- **One-Shot / Manual Mode:** `loop.sh`, `promotion.sh start`, and `charge/speed.sh` no longer run automatically in the background; `promotion.sh` now executes `apply-adaptive` in a single one-shot pass.
-- **New WebUI Action:** Added a **Run All (One-Shot)** button on the **Home** tab to manually trigger `service.sh` (ideal for temproot & AxManager environments).
-- **`promotion.sh` Overhaul:** Rewritten in pure POSIX `sh` to eliminate syntax errors in AxManager BusyBox Standalone Mode, plus added support for `com.mobilelegends.mi`.
-- **Temproot & AxManager Stability:**
-  - Replaced the `/system/bin` alias loop with `export PATH`.
-  - Added a PID lock in `service.sh` and explicit `sh` invocations across all sub-scripts and WebUI calls.
-  - Applied `su 2000 -c` fallback only when needed to prevent hangs and duplicate notifications.
-  - Removed the blocking `sleep 30m` call in `thermal.sh`.
-- **Performance & System Hygiene:** Removed `chmod 444` sysfs locks and stutter-inducing `debug.sf.*` props; configured `sugov_ext` governor, `read_ahead_kb=256`, clean system dump, and dropped `webui.apk`.
+- **Package:** `CMDLite-klee-2613-AX-LiquidGlass.zip`
+- **Module ID:** `klee_tweaks` (`versionCode: 2613`)
+- **Target:** AIO System Optimization + POCO X8 Pro / HyperOS MTK
+
+### Highlights
+- **KLEE-Tweaks Edition:** Rebranded module (`KLEE-Tweaks`) with custom `klee_banner.jpg` artwork and Crystal Liquid Glass WebUI.
+- **Auto-Update Ready:** Pre-configured `updateJson` in `module.prop` for 1-click updates in AxManager / KernelSU / Magisk / APatch.
+- **One-Shot / Manual Mode & Stability:** Includes pure POSIX `sh` `promotion.sh`, WebUI **Run All (One-Shot)** trigger, PID lock in `service.sh`, `sugov_ext` governor, and `read_ahead_kb=256`.
